@@ -47,6 +47,8 @@ Transition: **founding phase** → **stewardship phase** → **community-governe
 
 ## 3. Open source and intellectual property
 
+> **Superseded on 6 Dec 2026.** The founder chose the Honey Badger Labs house pattern instead: PolyForm Noncommercial 1.0.0 for code, content all rights reserved, commercial licences by agreement. See [decisions.md](decisions.md). The original recommendation is kept below for the record.
+
 The whole core platform is open source and can be forked, operated and deployed independently.
 
 | Asset | Proposed approach |

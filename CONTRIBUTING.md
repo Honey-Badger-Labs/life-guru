@@ -19,6 +19,12 @@ Reviewers check sources, licence, safety and wording in public before an entry i
 - Facts live in `data/`, never in the page. Run `npm test` before every commit.
 - One change per pull request. Changes touching safety, personal data or governance need a human maintainer’s approval; no AI agent merges them.
 
-## Sign-off
+## Your rights when you contribute
 
-Licences are not chosen yet. When they are, contributions will use a Developer Certificate of Origin sign-off (`git commit -s`) so nobody gives away rights they did not mean to.
+Life Guru's code is under the PolyForm Noncommercial License and its content is all rights reserved, with commercial licences sold by Honey Badger Labs (see [LICENSE-CONTENT.md](LICENSE-CONTENT.md)). So that this works for contributions too, by opening a pull request or a knowledge issue you confirm that:
+
+1. You wrote it, or have the right to share it, and it holds no one's private information.
+2. You keep your copyright, and you give Jaco Olivier, trading as Honey Badger Labs, a permanent, worldwide, royalty-free licence to use, change, publish and relicense it, including in commercial licences.
+3. You will be credited as you ask.
+
+Sign off each commit with `git commit -s` to confirm this.

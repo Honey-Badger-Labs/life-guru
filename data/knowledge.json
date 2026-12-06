@@ -8,11 +8,13 @@
       "evidence": "reasoning",
       "summary": "For seven days, jot down three things each evening: roughly how you slept, how your energy felt, and one thing that lifted or drained it. At the end of the week, look for patterns you did not expect.",
       "limitations": "Self-observation can show patterns; it cannot diagnose anything. If something worries you, talk to a qualified health professional.",
-      "perspectives": ["Some people find tracking makes them anxious rather than curious. Stop if that happens to you."],
+      "perspectives": [
+        "Some people find tracking makes them anxious rather than curious. Stop if that happens to you."
+      ],
       "applicability": "Anywhere. Needs only a few minutes and somewhere to write.",
       "sources": [],
       "contributor": "Life Guru founding team",
-      "licence": "CC BY 4.0 (proposed)",
+      "licence": "All rights reserved (Honey Badger Labs)",
       "published": "2026-12-06",
       "review": "2027-06-06"
     },
@@ -23,11 +25,13 @@
       "evidence": "reasoning",
       "summary": "Pick someone who matters to you. Ask one real question about their life (not logistics) and listen to the answer without fixing, advising or turning it back to yourself.",
       "limitations": "Not every relationship is safe to open up. You never owe closeness to someone who harms you.",
-      "perspectives": ["Cultures differ in how directly people talk about feelings; adapt the question to what feels respectful where you are."],
+      "perspectives": [
+        "Cultures differ in how directly people talk about feelings; adapt the question to what feels respectful where you are."
+      ],
       "applicability": "Anywhere; in person, by message or by phone.",
       "sources": [],
       "contributor": "Life Guru founding team",
-      "licence": "CC BY 4.0 (proposed)",
+      "licence": "All rights reserved (Honey Badger Labs)",
       "published": "2026-12-06",
       "review": "2027-06-06"
     },
@@ -38,11 +42,13 @@
       "evidence": "reasoning",
       "summary": "Draw two columns. In one, list activities after which you feel more yourself; in the other, those after which you feel less. Look for what the first column has in common.",
       "limitations": "Purpose is not only found in what feels good; duties and hard seasons can carry meaning too.",
-      "perspectives": ["Philosophical and religious traditions disagree on whether purpose is found, chosen or given. The exercise does not settle that question."],
+      "perspectives": [
+        "Philosophical and religious traditions disagree on whether purpose is found, chosen or given. The exercise does not settle that question."
+      ],
       "applicability": "Anywhere.",
       "sources": [],
       "contributor": "Life Guru founding team",
-      "licence": "CC BY 4.0 (proposed)",
+      "licence": "All rights reserved (Honey Badger Labs)",
       "published": "2026-12-06",
       "review": "2027-06-06"
     },
@@ -53,11 +59,13 @@
       "evidence": "reasoning",
       "summary": "Write down, as honestly as you can, what comes in and what goes out in a typical month. Knowing the shape of your money is a first step before any decision about it.",
       "limitations": "This is not financial advice. Laws, banks, benefits and costs differ by country; seek qualified local advice for decisions.",
-      "perspectives": ["For people with irregular or very low income, a monthly view may mislead; a week-by-week view can fit better."],
+      "perspectives": [
+        "For people with irregular or very low income, a monthly view may mislead; a week-by-week view can fit better."
+      ],
       "applicability": "Anywhere; adapt to how income arrives where you live.",
       "sources": [],
       "contributor": "Life Guru founding team",
-      "licence": "CC BY 4.0 (proposed)",
+      "licence": "All rights reserved (Honey Badger Labs)",
       "published": "2026-12-06",
       "review": "2027-06-06"
     },
@@ -72,7 +80,7 @@
       "applicability": "Anywhere.",
       "sources": [],
       "contributor": "Life Guru founding team",
-      "licence": "CC BY 4.0 (proposed)",
+      "licence": "All rights reserved (Honey Badger Labs)",
       "published": "2026-12-06",
       "review": "2027-06-06"
     },
@@ -87,7 +95,7 @@
       "applicability": "Anywhere.",
       "sources": [],
       "contributor": "Life Guru founding team",
-      "licence": "CC BY 4.0 (proposed)",
+      "licence": "All rights reserved (Honey Badger Labs)",
       "published": "2026-12-06",
       "review": "2027-06-06"
     }

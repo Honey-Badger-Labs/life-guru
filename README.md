@@ -2,7 +2,7 @@
 
 **Life is a journey. Let’s navigate it together.**
 
-An open, community-governed initiative to help people navigate life through open knowledge, collective intelligence and responsible technology. Part of the [Honey Badger Labs](https://honey-badger-labs.github.io/) shelf (sustainability; it will link to SustainNet later).
+A community-governed initiative, built in the open, to help people navigate life through open knowledge, collective intelligence and responsible technology. Part of the [Honey Badger Labs](https://honey-badger-labs.github.io/) shelf (sustainability; it will link to SustainNet later).
 
 Live: **https://honey-badger-labs.github.io/life-guru/**
 
@@ -47,6 +47,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Knowledge is proposed through the **Know
 
 ## Licence
 
-**Not chosen yet.** The software and knowledge licences are founding decisions ([decisions](docs/decisions.md)); the candidates are Apache 2.0 for code and CC BY 4.0 for knowledge and documentation. Until one is chosen, please do not assume any licence.
+The code is free for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE): anyone may read, run, change and share it for personal use, study, charities, schools and public bodies. Commercial use needs a licence from the copyright holder (open an issue to ask). The knowledge, prompts, documentation, name and logo are all rights reserved: free to read and link to, not to copy or reuse without permission. [LICENSE-CONTENT.md](LICENSE-CONTENT.md) says which files are which.
+
+The code is public to read, but this is a *source-available* licence, not an OSI open-source one, because commercial use needs permission.
 
 Made with AI tools, openly.

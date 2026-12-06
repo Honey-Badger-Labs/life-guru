@@ -1,0 +1,59 @@
+name: Knowledge contribution
+description: Propose an entry for the Life Guru Knowledge Commons.
+title: "Knowledge: "
+labels: ["knowledge"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please do not include anyone's private information. Entries are reviewed in public before publication.
+  - type: input
+    id: title
+    attributes: { label: Title }
+    validations: { required: true }
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Area
+      options: [Health, Relationships, Purpose, Security, Freedom, Joy, Other]
+    validations: { required: true }
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Kind of knowledge
+      options:
+        - Well supported by research
+        - Recognised professional perspective
+        - Philosophical interpretation
+        - Emerging hypothesis
+        - Lived experience
+        - Experts disagree
+        - General reasoning (not evidence)
+    validations: { required: true }
+  - type: textarea
+    id: summary
+    attributes: { label: Summary, description: Plain words, a few sentences. }
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes: { label: Sources, description: Links or full references. Required for research and professional claims. }
+  - type: textarea
+    id: limitations
+    attributes: { label: What it cannot tell people }
+    validations: { required: true }
+  - type: textarea
+    id: perspectives
+    attributes: { label: Other perspectives or disagreements }
+  - type: input
+    id: applicability
+    attributes: { label: Where it applies (countries, cultures, circumstances) }
+  - type: input
+    id: attribution
+    attributes: { label: How you would like to be credited }
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Agreement
+      options:
+        - label: I wrote this or have the right to share it, and it contains no one's private information.
+          required: true

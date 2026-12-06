@@ -1,0 +1,11 @@
+{
+  "candidates-note": "Sources listed with read: false are candidates only. Nothing in the Commons may rely on them until someone has read them and set read: true with the date and what was checked.",
+  "sources": {
+    "who-physical-activity": { "title": "Physical activity (fact sheet)", "publisher": "World Health Organization", "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity", "read": false },
+    "cdc-sleep": { "title": "About sleep", "publisher": "US Centers for Disease Control and Prevention", "url": "https://www.cdc.gov/sleep/about/index.html", "read": false },
+    "holt-lunstad-2010": { "title": "Social relationships and mortality risk: a meta-analytic review", "publisher": "PLOS Medicine (Holt-Lunstad, Smith and Layton, 2010)", "url": "https://doi.org/10.1371/journal.pmed.1000316", "read": false },
+    "emmons-mccullough-2003": { "title": "Counting blessings versus burdens", "publisher": "Journal of Personality and Social Psychology (Emmons and McCullough, 2003)", "url": "https://pubmed.ncbi.nlm.nih.gov/12585811/", "read": false },
+    "epictetus-enchiridion": { "title": "The Enchiridion", "publisher": "Epictetus (c. 125 CE), translation to be chosen", "url": "http://classics.mit.edu/Epictetus/epicench.html", "read": false },
+    "cfpb-emergency-fund": { "title": "An essential guide to building an emergency fund", "publisher": "US Consumer Financial Protection Bureau", "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/", "read": false }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "dimensions": [
+    { "id": "health", "name": "Health", "colour": "#3E8E6B", "about": "Physical wellbeing, mental health literacy, nutrition, sleep and resilience." },
+    { "id": "relationships", "name": "Relationships", "colour": "#C0603A", "about": "Communication, family, friendships, belonging and interpersonal skills." },
+    { "id": "purpose", "name": "Purpose", "colour": "#6A5AA8", "about": "Career, identity, philosophy, spirituality, contribution and personal growth." },
+    { "id": "security", "name": "Security", "colour": "#2F6F9E", "about": "Financial literacy, safety, preparedness and stability." },
+    { "id": "freedom", "name": "Freedom", "colour": "#8F6E12", "about": "Autonomy, time, mobility, independence and opportunity." },
+    { "id": "joy", "name": "Joy", "colour": "#C2457A", "about": "Creativity, adventure, play, curiosity, gratitude and enjoyment." }
+  ],
+  "loop": {
+    "status": "Draft method. The founding RFC decides the final LIFE loop; this is a starting point to test.",
+    "steps": {
+      "look": {
+        "name": "Look",
+        "lead": "Where am I now?",
+        "prompts": [
+          "Describe how things are in this part of your life, as plainly as you can.",
+          "What is working, even a little?",
+          "What do you not know yet that would help?"
+        ]
+      },
+      "imagine": {
+        "name": "Imagine",
+        "lead": "What would better look like?",
+        "prompts": [
+          "If this part of your life were a little better in three months, what would you notice?",
+          "Whose life, choice or idea has shown you another way? What could you borrow from it?",
+          "What would you want to keep the same?"
+        ]
+      },
+      "focus": {
+        "name": "Focus",
+        "lead": "What is one small next step?",
+        "prompts": [
+          "Choose one step small enough to start this week.",
+          "When and where will you do it?",
+          "What might get in the way, and what will you do then?"
+        ]
+      },
+      "evaluate": {
+        "name": "Evaluate",
+        "lead": "What happened, and what did I learn?",
+        "prompts": [
+          "What did you actually do?",
+          "What changed, in you or around you?",
+          "What will you keep, change or stop next time?"
+        ]
+      }
+    }
+  }
+}

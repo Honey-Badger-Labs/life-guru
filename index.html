@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Life Guru: an open, community-governed platform for navigating life. Everything you write stays on your device.">
+  <meta name="theme-color" content="#F6F1E7">
+  <title>Life Guru</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="brand">
+      <img src="icon.svg" alt="" width="40" height="40">
+      <div>
+        <p class="name">Life Guru</p>
+        <p class="tag">Life is a journey. Let’s navigate it together.</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button role="tab" id="tab-compass" aria-controls="compass" aria-selected="true">Compass</button>
+      <button role="tab" id="tab-navigate" aria-controls="navigate" aria-selected="false">Navigate</button>
+      <button role="tab" id="tab-commons" aria-controls="commons" aria-selected="false">Commons</button>
+      <button role="tab" id="tab-data" aria-controls="data" aria-selected="false">Your data</button>
+      <button role="tab" id="tab-about" aria-controls="about" aria-selected="false">About</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <p class="prototype">Early prototype · Founding phase · Everything you write stays on this device</p>
+
+    <section id="compass" role="tabpanel" aria-labelledby="tab-compass">
+      <h1>Your Life Compass</h1>
+      <p class="lead">Six areas of life. For each, say how it is <strong>now</strong> and how much it <strong>matters</strong> to you. There are no right answers, and only you see them.</p>
+      <div class="compass-grid">
+        <figure class="radar-wrap">
+          <svg id="radar" viewBox="-55 0 470 360" role="img" aria-labelledby="radar-title"><title id="radar-title">Your compass</title></svg>
+          <figcaption><span class="key now"></span> Now <span class="key matters"></span> Matters</figcaption>
+        </figure>
+        <form id="compass-form" class="sliders"></form>
+      </div>
+      <div class="compass-actions">
+        <button class="btn" id="save-reading" type="button">Save this reading</button>
+        <span id="saved-note" class="note" aria-live="polite"></span>
+      </div>
+      <div id="focus" class="focus"></div>
+      <details id="history" class="history"><summary>Past readings</summary><ol id="history-list"></ol></details>
+    </section>
+
+    <section id="navigate" role="tabpanel" aria-labelledby="tab-navigate" hidden>
+      <h1>Navigate</h1>
+      <p class="lead">The LIFE loop: <strong>Look</strong> at where you are, <strong>Imagine</strong> what better could be, <strong>Focus</strong> on one small step, <strong>Evaluate</strong> what happened. Then go round again.</p>
+      <p class="draft" id="loop-status"></p>
+      <div class="start">
+        <label for="new-dim">Start a journey in</label>
+        <select id="new-dim"></select>
+        <button class="btn" id="start-journey" type="button">Start</button>
+      </div>
+      <div id="journey"></div>
+      <h2 class="small-h">Your journeys</h2>
+      <ul id="journeys" class="journeys"></ul>
+    </section>
+
+    <section id="commons" role="tabpanel" aria-labelledby="tab-commons" hidden>
+      <h1>The Knowledge Commons</h1>
+      <p class="lead">An open library, built by contributors and reviewed in public. Every entry says what kind of knowledge it is, where it comes from, and what it cannot tell you.</p>
+      <div class="filters">
+        <label>Area <select id="f-domain"><option value="">All areas</option></select></label>
+        <label>Kind <select id="f-evidence"><option value="">All kinds</option></select></label>
+      </div>
+      <div id="entries" class="entries"></div>
+      <aside class="contribute">
+        <h2>Contribute</h2>
+        <p>Knowledge enters the Commons on purpose, never from anyone’s private notes. Propose an entry with its sources, and reviewers check it in the open before it is published.</p>
+        <a class="btn" href="https://github.com/Honey-Badger-Labs/life-guru/issues/new?template=knowledge-contribution.yml" rel="noopener">Propose an entry</a>
+      </aside>
+      <details class="evidence-key"><summary>Kinds of knowledge</summary><dl id="evidence-key"></dl><p>A finding, a philosophy and a personal story can all help. They are not the same kind of evidence, and the Commons never pretends they are.</p></details>
+    </section>
+
+    <section id="data" role="tabpanel" aria-labelledby="tab-data" hidden>
+      <h1>Your data</h1>
+      <p class="lead">Life Guru has no accounts and sends nothing anywhere. Your readings and journeys are kept in this browser only. You can take them with you or delete them at any time.</p>
+      <p id="data-summary" class="note"></p>
+      <div class="data-actions">
+        <button class="btn" id="export" type="button">Download my data</button>
+        <label class="btn ghost" for="import">Load from a file</label>
+        <input id="import" type="file" accept="application/json" hidden>
+        <button class="btn danger" id="wipe" type="button">Delete everything</button>
+      </div>
+      <p id="data-note" class="note" aria-live="polite"></p>
+    </section>
+
+    <section id="about" role="tabpanel" aria-labelledby="tab-about" hidden>
+      <h1>About Life Guru</h1>
+      <p class="lead">An open initiative to help people navigate life through open knowledge, collective intelligence and responsible technology. Built by people, informed by knowledge, enabled by responsible AI.</p>
+      <h2>Seven principles</h2>
+      <ol class="principles">
+        <li><strong>Open by default.</strong> Open-source software and openly accessible knowledge wherever licensing permits.</li>
+        <li><strong>Human agency.</strong> You stay in control of your life and your decisions.</li>
+        <li><strong>Pluralism.</strong> Many perspectives, cultures and philosophies are welcome.</li>
+        <li><strong>Evidence integrity.</strong> Claims, sources, limits and disagreements stay visible.</li>
+        <li><strong>Inclusive by design.</strong> Accessible, affordable and adaptable across the world.</li>
+        <li><strong>Community ownership.</strong> Contributors have real governance rights.</li>
+        <li><strong>Sustainable impact.</strong> Money serves the mission, never the other way round.</li>
+      </ol>
+      <h2>Where it stands</h2>
+      <p>Life Guru is in its <strong>founding phase</strong>. This prototype has the Compass, a draft of the LIFE loop and the first shape of the Commons. There is no AI in it yet: when it comes, it will be replaceable, will cite its sources and will say when it does not know. The licence, governance charter and legal home are open founding decisions, made in public.</p>
+      <p><a href="https://github.com/Honey-Badger-Labs/life-guru">Source and founding documents</a> · Part of the <a href="https://honey-badger-labs.github.io/">Honey Badger Labs</a> shelf · Sustainability</p>
+      <p class="note">Made with AI tools, openly.</p>
+    </section>
+  </main>
+
+  <footer class="care">
+    <p><strong>Life Guru is not medical, psychological, legal or financial advice.</strong> If you or someone else is in danger, contact your local emergency number now. If you are struggling, reach out to someone you trust or a local crisis line.</p>
+  </footer>
+</body>
+</html>
